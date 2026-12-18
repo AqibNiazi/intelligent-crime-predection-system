@@ -1,0 +1,3 @@
+Evaluation,Accuracy,Macro-F1
+Existing stratified random split,0.2992876118923126,0.0828818836358107
+Chronological holdout (seen test classes),0.2926375281317157,0.06489388548439484

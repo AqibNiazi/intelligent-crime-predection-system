@@ -1,0 +1,10 @@
+fold,origin,method,MAE,sMAPE_percent,coverage_80
+1,2022-12-30,Prophet,0.006086029547747806,6.666666666666667,1.0
+1,2022-12-30,Seasonal naive (weekly),0.0,0.0,
+1,2022-12-30,Seasonal naive (yearly),0.0,0.0,
+2,2023-01-29,Prophet,0.0,0.0,1.0
+2,2023-01-29,Seasonal naive (weekly),0.0,0.0,
+2,2023-01-29,Seasonal naive (yearly),0.0,0.0,
+3,2023-02-28,Prophet,1.5666666666666667,33.33333333333333,1.0
+3,2023-02-28,Seasonal naive (weekly),1.5666666666666667,33.33333333333333,
+3,2023-02-28,Seasonal naive (yearly),1.6,40.0,

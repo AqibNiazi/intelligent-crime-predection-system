@@ -1,0 +1,3 @@
+Setting,Accuracy,Macro-F1
+Existing random row split,0.9082011598338913,0.9323657977893278
+Grouped by exact Description,0.666182956867088,0.6753028995712564
