@@ -27,10 +27,6 @@ CrimeSense investigates how much can be learned from public urban incident recor
 
 The central theme is evaluation discipline. A random split can place similar incidents in both training and test sets; repeated categorical descriptions can make text classification look easier than generalising to unseen descriptions; a forecast plot alone does not demonstrate forecasting skill. CrimeSense therefore compares random and chronological classification, tests a grouped text split, examines spatial persistence, and evaluates forecasts at multiple rolling origins.
 
-The project also includes a Flask API and React dashboard. The deployed application is an engineering demonstration; the stricter research evaluations are performed in the notebook.
-
-![CrimeSense application dashboard](assets/research_figures/dashboard.png)
-
 ## Research questions
 
 **RQ1 — Spatio-temporal signal.** How much information about recorded crime type is carried by incident location and time? How does performance change when evaluation moves from a stratified random split to a chronological holdout?
